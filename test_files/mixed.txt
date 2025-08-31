@@ -1,0 +1,28 @@
+// JavaScript code with mixed content
+const greeting = "Hello, world!"; // Simple ASCII
+
+// French developer's comment: TODO: Fix the café module
+const name = "Étienne"; // French name with accent
+
+function calculate(price) {
+    // Price in euros: €99.99
+    return price * 1.20; // Add 20% tax
+}
+
+// Some data with Unicode
+const data = {
+    city: "São Paulo",
+    weather: "26°C",
+    note: "Remember to check the résumé",
+    emoji: "✓ Task completed"
+};
+
+/* Multi-line comment
+   with "smart quotes"
+   and em—dash
+*/
+
+console.log(`Temperature: ${data.weather}`);
+
+// Chinese comment: 这是一个测试
+// Russian comment: Это тест

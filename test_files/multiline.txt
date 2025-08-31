@@ -1,0 +1,16 @@
+This is a test file with some ASCII text.
+
+Here comes a block of non-ASCII that spans
+多个
+行的
+中文
+文字
+
+And then back to ASCII.
+
+Another example: Étienne
+François
+René
+Désirée
+
+Final ASCII text.

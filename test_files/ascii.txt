@@ -1,0 +1,5 @@
+This is a simple ASCII file.
+No special characters here.
+Just plain English text.
+Numbers: 1234567890
+Symbols: !@#$%^&*()_+-=[]{}|;:'"<>,.?/

@@ -1,0 +1,22 @@
+This file contains various Unicode characters.
+
+French: Café, naïve, résumé, château
+German: Über, Größe, schön, müssen
+Spanish: Niño, señor, mañana, español
+Japanese: 漢字, ひらがな, カタカナ, 日本語
+Chinese: 中文字符, 你好世界
+Korean: 한글, 안녕하세요
+Russian: Привет мир, русский язык
+Greek: Ελληνικά, αβγδε
+Arabic: العربية, مرحبا
+Hebrew: עברית, שלום
+
+Emoji: 😀 🎉 ❤️ 🚀 🌟
+
+Math symbols: ∑ ∏ √ ∞ ≈ ≠ ≤ ≥
+Currency: € £ ¥ ₹ ₽ ¢
+
+"Smart quotes" and —em dashes— and …ellipsis…
+
+Zero-width characters: ‌‍ (between these parentheses)
+Right-to-left mark: ‏example text
