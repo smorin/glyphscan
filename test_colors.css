@@ -1,0 +1,30 @@
+/* Test CSS file with various hex color formats */
+
+.hex-colors {
+  /* 3-digit hex */
+  color: #f00;          /* red */
+  border: 1px solid #0f0; /* green */
+  background: #00f;     /* blue */
+  
+  /* 4-digit hex with alpha */
+  shadow: #000a;        /* black with alpha */
+  highlight: #fff8;     /* white with alpha */
+  
+  /* 6-digit hex */
+  primary: #ff0000;     /* red */
+  secondary: #00ff00;   /* green */
+  tertiary: #0000ff;    /* blue */
+  
+  /* 8-digit hex with alpha */
+  transparent-red: #ff000080;   /* 50% opacity red */
+  transparent-blue: #0000ffcc;  /* 80% opacity blue */
+  
+  /* Edge cases */
+  almost-hex: #ggg;     /* Not a valid hex color */
+  partial: #12;         /* Too short */
+  toolong: #1234567890; /* Too long */
+  
+  /* Mixed case should work */
+  mixedCase: #AbCdEf;
+  mixedAlpha: #12Cd45Ff;
+}

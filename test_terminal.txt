@@ -1,0 +1,25 @@
+Terminal ANSI/SGR Color Sequences
+
+24-bit colors:
+\x1b[38;2;255;0;0mRed text\x1b[0m
+\033[48;2;0;255;0mGreen background\033[0m
+\x1B[38;2;0;0;255mBlue text\x1B[0m
+
+256-color palette:
+\x1b[38;5;196mBright red\x1b[0m
+\033[48;5;27mBlue background\033[0m
+\x1B[38;5;82mGreen text\x1B[0m
+
+16-color ANSI:
+\x1b[31mRed\x1b[0m
+\x1b[42mGreen bg\x1b[0m
+\x1b[94mBright blue\x1b[0m
+\x1b[103mBright yellow bg\x1b[0m
+
+CSS Functions in strings:
+background: rgb(255, 128, 0);
+color: rgba(255, 0, 0, 0.5);
+border: hsl(120, 100%, 50%);
+shadow: hsla(240, 100%, 50%, 0.3);
+modern: lab(50% 40 20);
+modern2: oklch(60% 0.15 50deg);

@@ -1,0 +1,930 @@
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:33:3454 [css-keyword] "mark
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:33:5758 [css-keyword] "mark
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:33:6492 [css-keyword] "mark
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:33:6688 [css-keyword] "mark
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:40:7115 [css-keyword] "Red
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:40:7174 [css-keyword] "Red
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:40:9218 [css-keyword] "azure
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:47:29560 [hex] #def RGB(221, 238, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:10394 [hex] #0000CC RGB(0, 0, 204)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:10404 [hex] #0000FF RGB(0, 0, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:10414 [hex] #0033CC RGB(0, 51, 204)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:10424 [hex] #0033FF RGB(0, 51, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:10434 [hex] #0066CC RGB(0, 102, 204)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:10444 [hex] #0066FF RGB(0, 102, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:10454 [hex] #0099CC RGB(0, 153, 204)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:10464 [hex] #0099FF RGB(0, 153, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:10474 [hex] #00CC00 RGB(0, 204, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:10484 [hex] #00CC33 RGB(0, 204, 51)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:10494 [hex] #00CC66 RGB(0, 204, 102)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:10504 [hex] #00CC99 RGB(0, 204, 153)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:10514 [hex] #00CCCC RGB(0, 204, 204)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:10524 [hex] #00CCFF RGB(0, 204, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:10534 [hex] #3300CC RGB(51, 0, 204)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:10544 [hex] #3300FF RGB(51, 0, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:10554 [hex] #3333CC RGB(51, 51, 204)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:10564 [hex] #3333FF RGB(51, 51, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:10574 [hex] #3366CC RGB(51, 102, 204)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:10584 [hex] #3366FF RGB(51, 102, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:10594 [hex] #3399CC RGB(51, 153, 204)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:10604 [hex] #3399FF RGB(51, 153, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:10614 [hex] #33CC00 RGB(51, 204, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:10624 [hex] #33CC33 RGB(51, 204, 51)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:10634 [hex] #33CC66 RGB(51, 204, 102)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:10644 [hex] #33CC99 RGB(51, 204, 153)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:10654 [hex] #33CCCC RGB(51, 204, 204)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:10664 [hex] #33CCFF RGB(51, 204, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:10674 [hex] #6600CC RGB(102, 0, 204)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:10684 [hex] #6600FF RGB(102, 0, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:10694 [hex] #6633CC RGB(102, 51, 204)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:10704 [hex] #6633FF RGB(102, 51, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:10714 [hex] #66CC00 RGB(102, 204, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:10724 [hex] #66CC33 RGB(102, 204, 51)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:10734 [hex] #9900CC RGB(153, 0, 204)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:10744 [hex] #9900FF RGB(153, 0, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:10754 [hex] #9933CC RGB(153, 51, 204)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:10764 [hex] #9933FF RGB(153, 51, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:10774 [hex] #99CC00 RGB(153, 204, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:10784 [hex] #99CC33 RGB(153, 204, 51)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:10794 [hex] #CC0000 RGB(204, 0, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:10804 [hex] #CC0033 RGB(204, 0, 51)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:10814 [hex] #CC0066 RGB(204, 0, 102)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:10824 [hex] #CC0099 RGB(204, 0, 153)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:10834 [hex] #CC00CC RGB(204, 0, 204)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:10844 [hex] #CC00FF RGB(204, 0, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:10854 [hex] #CC3300 RGB(204, 51, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:10864 [hex] #CC3333 RGB(204, 51, 51)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:10874 [hex] #CC3366 RGB(204, 51, 102)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:10884 [hex] #CC3399 RGB(204, 51, 153)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:10894 [hex] #CC33CC RGB(204, 51, 204)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:10904 [hex] #CC33FF RGB(204, 51, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:10914 [hex] #CC6600 RGB(204, 102, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:10924 [hex] #CC6633 RGB(204, 102, 51)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:10934 [hex] #CC9900 RGB(204, 153, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:10944 [hex] #CC9933 RGB(204, 153, 51)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:10954 [hex] #CCCC00 RGB(204, 204, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:10964 [hex] #CCCC33 RGB(204, 204, 51)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:10974 [hex] #FF0000 RGB(255, 0, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:10984 [hex] #FF0033 RGB(255, 0, 51)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:10994 [hex] #FF0066 RGB(255, 0, 102)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:11004 [hex] #FF0099 RGB(255, 0, 153)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:11014 [hex] #FF00CC RGB(255, 0, 204)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:11024 [hex] #FF00FF RGB(255, 0, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:11034 [hex] #FF3300 RGB(255, 51, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:11044 [hex] #FF3333 RGB(255, 51, 51)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:11054 [hex] #FF3366 RGB(255, 51, 102)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:11064 [hex] #FF3399 RGB(255, 51, 153)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:11074 [hex] #FF33CC RGB(255, 51, 204)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:11084 [hex] #FF33FF RGB(255, 51, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:11094 [hex] #FF6600 RGB(255, 102, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:11104 [hex] #FF6633 RGB(255, 102, 51)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:11114 [hex] #FF9900 RGB(255, 153, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:11124 [hex] #FF9933 RGB(255, 153, 51)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:11134 [hex] #FFCC00 RGB(255, 204, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:60:11144 [hex] #FFCC33 RGB(255, 204, 51)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:64:80373 [css-keyword] "Field
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:64:94280 [css-keyword] "Field
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:65:2605 [css-keyword] "Field
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:70:4481 [css-keyword] "Field
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:72:11477 [css-keyword] "Field
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:77:24606 [css-keyword] "field
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:96:7121 [hex] #160 RGB(17, 102, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:96:7159 [hex] #162 RGB(17, 102, 34)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:96:7199 [hex] #163 RGB(17, 102, 51)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:96:7235 [hex] #165 RGB(17, 102, 85)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:96:7273 [hex] #8364 RGB(136, 51, 102) A=0.27
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:96:7317 [hex] #169 RGB(17, 102, 153)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:96:7353 [hex] #174 RGB(17, 119, 68)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:96:7389 [hex] #8377 RGB(136, 51, 119) A=0.47
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:104:21797 [css-keyword] "Field
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:104:44078 [css-keyword] "Field
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:109:48771 [hex] #Acce RGB(170, 204, 204) A=0.93
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:118:97520 [hex] #Acce RGB(170, 204, 204) A=0.93
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:124:4540 [css-keyword] "field
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:127:3190 [css-keyword] "Field
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:130:3970 [css-keyword] "Field
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:130:11760 [css-keyword] "Field
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:130:25386 [css-keyword] "Field
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:130:30062 [css-keyword] "field
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:130:41877 [css-keyword] "Field
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:145:8669 [css-keyword] "field
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:147:20495 [css-keyword] "Field
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:149:14508 [css-keyword] "field
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:149:34607 [css-keyword] "Field
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:149:45371 [hex] #Acce RGB(170, 204, 204) A=0.93
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:165:172848 [structure] [101,204,205,304] RGB(101, 204, 205) A=304.00
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:207:90229 [structure] [0,0,255,255] RGB(0, 0, 255) A=255.00
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:207:103874 [structure] [239,187,191] RGB(239, 187, 191)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:210:51270 [structure] [0,5,6,11] RGB(0, 5, 6) A=11.00
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:212:18349 [css-keyword] "highlight
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:213:109 [css-keyword] :highlight
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:213:207 [css-keyword] :highlight
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:215:50074 [css-keyword] "tan
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:217:3327 [css-keyword] "tan
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:217:27653 [hex] #def RGB(221, 238, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:217:31053 [css-keyword] "tan
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:217:43188 [css-keyword] "canvas
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:217:43441 [css-keyword] "mark
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:217:48075 [css-keyword] "white
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:218:7812 [css-keyword] "canvas
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:218:8065 [css-keyword] "mark
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:218:12699 [css-keyword] "white
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:218:53526 [css-keyword] "Black
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:218:54023 [css-keyword] "Blue
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:218:54988 [css-keyword] "Brown
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:218:65970 [css-keyword] "Cyan
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:218:87598 [css-keyword] "Gray
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:218:87779 [css-keyword] "Green
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:218:100347 [css-keyword] "LightBlue
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:218:100372 [css-keyword] "LightCyan
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:218:100394 [css-keyword] "LightGray
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:218:100406 [css-keyword] "LightGreen
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:218:100475 [css-keyword] "LightPink
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:218:100527 [css-keyword] "LightYellow
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:218:103876 [css-keyword] "Magenta
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:218:114698 [css-keyword] "Orange
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:218:118682 [css-keyword] "Pink
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:218:122450 [css-keyword] "Purple
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:218:124541 [css-keyword] "Red
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:218:140656 [css-keyword] "Tan
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:218:144635 [css-keyword] "Transparent
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:218:150734 [css-keyword] "White
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:218:151918 [css-keyword] "Yellow
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:218:316754 [css-keyword] "canvas
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:218:317007 [css-keyword] "mark
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:218:321641 [css-keyword] "white
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:219:50381 [css-keyword] "tan
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:219:51592 [css-keyword] "tan
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:219:58596 [css-keyword] "tan
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:221:2569 [css-keyword] "canvas
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:221:2822 [css-keyword] "mark
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:221:7456 [css-keyword] "white
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:224:19040 [css-keyword] "Field
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:224:35119 [css-keyword] "field
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:249:44365 [hex] #Acce RGB(170, 204, 204) A=0.93
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:258:40969 [css-keyword] "field
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:258:53556 [css-keyword] "Field
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:258:69635 [css-keyword] "field
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:283:44365 [hex] #Acce RGB(170, 204, 204) A=0.93
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:301:3189 [css-keyword] "Field
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:317:86776 [hex] #Acce RGB(170, 204, 204) A=0.93
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:336:42481 [structure] [0,0,255,255] RGB(0, 0, 255) A=255.00
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:362:10399 [css-keyword] "cyan
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:362:10413 [css-keyword] "yellow
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:362:10430 [css-keyword] "yellow
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:362:10449 [css-keyword] "grey
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:362:10475 [css-keyword] "green
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:362:10488 [css-keyword] "magenta
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:362:10505 [css-keyword] "red
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:371:8629 [css-function] rgba(124, 124, 124, 0.75) RGB(124, 124, 124) A=0.75
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:379:3206 [hex] #333740 RGB(51, 55, 64)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:379:3537 [hex] #ee78e6 RGB(238, 120, 230)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:379:3569 [hex] #aaaaaa RGB(170, 170, 170)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:379:3725 [hex] #d7d7d7 RGB(215, 215, 215)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:379:6806 [css-function] rgba(120, 170, 210, 0.7) RGB(120, 170, 210) A=0.70
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:379:6841 [css-function] rgba(77, 200, 0, 0.3) RGB(77, 200, 0) A=0.30
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:379:6872 [css-function] rgba(255, 155, 0, 0.3) RGB(255, 155, 0) A=0.30
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:379:6904 [css-function] rgba(255, 200, 50, 0.3) RGB(255, 200, 50) A=0.30
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:379:9793 [hex] #f0f0f0 RGB(240, 240, 240)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:379:9807 [hex] #37afa9 RGB(55, 175, 169)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:379:9817 [hex] #63b19e RGB(99, 177, 158)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:379:9827 [hex] #80b393 RGB(128, 179, 147)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:379:9837 [hex] #97b488 RGB(151, 180, 136)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:379:9847 [hex] #abb67d RGB(171, 182, 125)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:379:9857 [hex] #beb771 RGB(190, 183, 113)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:379:9867 [hex] #cfb965 RGB(207, 185, 101)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:379:9877 [hex] #dfba57 RGB(223, 186, 87)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:379:9887 [hex] #efbb49 RGB(239, 187, 73)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:379:9897 [hex] #febc38 RGB(254, 188, 56)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:379:10879 [css-keyword] "canvas
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:380:24 [css-keyword] : red
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:3741 [hex] #ef6632 RGB(239, 102, 50)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:3789 [hex] #23272f RGB(35, 39, 47)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:3833 [css-function] rgba(255, 255, 255, 0.7) RGB(255, 255, 255) A=0.70
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:3886 [hex] #1a1aa6 RGB(26, 26, 166)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:3931 [hex] #ffffff RGB(255, 255, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:3976 [hex] #1a1aa6 RGB(26, 26, 166)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:4007 [hex] #ffffff RGB(255, 255, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:4044 [css-function] rgba(0, 136, 250, 0.1) RGB(0, 136, 250) A=0.10
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:4099 [hex] #e5e5e5 RGB(229, 229, 229)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:4138 [hex] #fff0f0 RGB(255, 240, 240)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:4178 [hex] #0088fa RGB(0, 136, 250)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:4216 [hex] #ffffff RGB(255, 255, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:4260 [hex] #ededed RGB(237, 237, 237)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:4287 [hex] #5f6673 RGB(95, 102, 115)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:4323 [hex] #cfd1d5 RGB(207, 209, 213)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:4357 [hex] #0088fa RGB(0, 136, 250)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:4390 [hex] #23272f RGB(35, 39, 47)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:4423 [hex] #23272f RGB(35, 39, 47)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:4450 [hex] #eeeeee RGB(238, 238, 238)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:4497 [hex] #cfd1d5 RGB(207, 209, 213)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:4549 [hex] #000000 RGB(0, 0, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:4599 [hex] #cfd1d5 RGB(207, 209, 213)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:4654 [hex] #333333 RGB(51, 51, 51)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:4692 [hex] #37afa9 RGB(55, 175, 169)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:4730 [hex] #63b19e RGB(99, 177, 158)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:4768 [hex] #80b393 RGB(128, 179, 147)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:4806 [hex] #97b488 RGB(151, 180, 136)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:4844 [hex] #abb67d RGB(171, 182, 125)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:4882 [hex] #beb771 RGB(190, 183, 113)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:4920 [hex] #cfb965 RGB(207, 185, 101)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:4958 [hex] #dfba57 RGB(223, 186, 87)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:4996 [hex] #efbb49 RGB(239, 187, 73)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:5034 [hex] #febc38 RGB(254, 188, 56)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:5075 [hex] #000000 RGB(0, 0, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:5110 [hex] #6a51b2 RGB(106, 81, 178)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:5154 [hex] #ffffff RGB(255, 255, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:5201 [hex] #e6e6e6 RGB(230, 230, 230)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:5257 [css-function] rgba(255, 255, 255, 0.25) RGB(255, 255, 255) A=0.25
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:5317 [hex] #777d88 RGB(119, 125, 136)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:5368 [css-function] rgba(255, 255, 255, 0.7) RGB(255, 255, 255) A=0.70
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:5430 [hex] #ffffff RGB(255, 255, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:5475 [hex] #fff0f0 RGB(255, 240, 240)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:5516 [hex] #ffd6d6 RGB(255, 214, 214)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:5555 [hex] #eb3941 RGB(235, 57, 65)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:5594 [hex] #fe2e31 RGB(254, 46, 49)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:5641 [hex] #000000 RGB(0, 0, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:5688 [hex] #fffbe5 RGB(255, 251, 229)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:5731 [hex] #fff5c1 RGB(255, 245, 193)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:5772 [hex] #f4bd00 RGB(244, 189, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:5813 [hex] #64460c RGB(100, 70, 12)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:5852 [css-function] rgba(0,0,0,.9) RGB(0, 0, 0) A=0.90
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:5904 [css-function] rgba(255, 255, 255, 0.1) RGB(255, 255, 255) A=0.10
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:5969 [hex] #178fb9 RGB(23, 143, 185)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:6004 [hex] #3d424a RGB(61, 66, 74)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:6037 [hex] #ffffff RGB(255, 255, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:6079 [hex] #ffffff RGB(255, 255, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:6103 [hex] #777d88 RGB(119, 125, 136)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:6130 [hex] #cfd1d5 RGB(207, 209, 213)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:6158 [hex] #eff0f1 RGB(239, 240, 241)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:6195 [css-function] hsl(0, 100%, 97%)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:6238 [css-function] hsl(0, 100%, 92%)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:6279 [hex] #ff0000 RGB(255, 0, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:6322 [hex] #777d88 RGB(119, 125, 136)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:6366 [hex] #2683e2 RGB(38, 131, 226)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:6419 [hex] #1a6bbc RGB(26, 107, 188)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:6451 [hex] #fff RGB(255, 255, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:6473 [hex] #0000ff RGB(0, 0, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:6510 [css-function] rgba(255, 255, 255, 0.75) RGB(255, 255, 255) A=0.75
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:6578 [hex] #eff0f1 RGB(239, 240, 241)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:6622 [hex] #000000 RGB(0, 0, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:6664 [hex] #0088fa RGB(0, 136, 250)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:6716 [hex] #e5e5e5 RGB(229, 229, 229)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:6762 [hex] #5f6673 RGB(95, 102, 115)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:6796 [hex] #fc3a4b RGB(252, 58, 75)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:6829 [hex] #3578e5 RGB(53, 120, 229)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:6865 [hex] #0088fa RGB(0, 136, 250)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:6896 [hex] #eeeeee RGB(238, 238, 238)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:6934 [hex] #dcdcdc RGB(220, 220, 220)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:6972 [hex] #d1d1d1 RGB(209, 209, 209)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:7007 [hex] #333333 RGB(51, 51, 51)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:7052 [hex] #d1d1d1 RGB(209, 209, 209)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:7103 [hex] #c9c9c9 RGB(201, 201, 201)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:7153 [hex] #444 RGB(68, 68, 68)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:7192 [hex] #ccc RGB(204, 204, 204)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:7237 [hex] #aaa RGB(170, 170, 170)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:7279 [hex] #fcf3dc RGB(252, 243, 220)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:7330 [hex] #f0e7d1 RGB(240, 231, 209)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:7377 [hex] #efc457 RGB(239, 196, 87)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:7430 [hex] #e3ba52 RGB(227, 186, 82)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:7479 [hex] #f6f6f6 RGB(246, 246, 246)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:7524 [hex] #eeeeee RGB(238, 238, 238)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:7565 [hex] #c9cacd RGB(201, 202, 205)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:7612 [hex] #93959a RGB(147, 149, 154)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:7652 [hex] #d3e5f6 RGB(211, 229, 246)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:7698 [hex] #c3d9ef RGB(195, 217, 239)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:7740 [hex] #9fc3f3 RGB(159, 195, 243)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:7788 [hex] #83afe9 RGB(131, 175, 233)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:7835 [hex] #11365e RGB(17, 54, 94)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:7877 [hex] #c88ff0 RGB(200, 143, 240)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:7925 [hex] #b281d6 RGB(178, 129, 214)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:7972 [hex] #3e2c4a RGB(62, 44, 74)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:8022 [hex] #b281d6 RGB(178, 129, 214)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:8078 [hex] #9d71bd RGB(157, 113, 189)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:8133 [hex] #3e2c4a RGB(62, 44, 74)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:8184 [hex] #b281d6 RGB(178, 129, 214)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:8241 [hex] #9d71bd RGB(157, 113, 189)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:8297 [hex] #3e2c4a RGB(62, 44, 74)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:8341 [hex] #9fc3f3 RGB(159, 195, 243)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:8391 [hex] #2683E2 RGB(38, 131, 226)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:8444 [hex] #f1cc14 RGB(241, 204, 20)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:8503 [hex] #ffdf37 RGB(255, 223, 55)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:8556 [hex] #a6e59f RGB(166, 229, 159)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:8615 [hex] #89d281 RGB(137, 210, 129)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:8670 [hex] #c9cacd RGB(201, 202, 205)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:8731 [hex] #93959a RGB(147, 149, 154)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:8773 [hex] #ee1638 RGB(238, 22, 56)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:8821 [hex] #da1030 RGB(218, 16, 48)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:8861 [hex] #000000 RGB(0, 0, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:8905 [hex] #ccc RGB(204, 204, 204)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:8949 [hex] #eeeeee RGB(238, 238, 238)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:8981 [css-keyword] "yellow
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:9022 [hex] #f7923b RGB(247, 146, 59)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:9073 [css-function] rgba(0, 136, 250, 0.1) RGB(0, 136, 250) A=0.10
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:9141 [css-function] rgba(0, 0, 0, 0.05) RGB(0, 0, 0) A=0.05
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:9186 [css-function] rgba(150, 150, 150, 0.5) RGB(150, 150, 150) A=0.50
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:9243 [hex] #0088fa RGB(0, 136, 250)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:9268 [hex] #000000 RGB(0, 0, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:9301 [hex] #ff0000 RGB(255, 0, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:9335 [hex] #ffffff RGB(255, 255, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:9381 [hex] #fc3a4b RGB(252, 58, 75)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:9422 [hex] #0088fa RGB(0, 136, 250)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:9464 [hex] #cfd1d5 RGB(207, 209, 213)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:9496 [hex] #ffffff RGB(255, 255, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:9535 [hex] #fb3655 RGB(251, 54, 85)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:9580 [hex] #f82042 RGB(248, 32, 66)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:9619 [hex] #ffffff RGB(255, 255, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:9667 [hex] #fd4d69 RGB(253, 77, 105)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:9700 [hex] #c2c2c2 RGB(194, 194, 194)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:9733 [hex] #fafafa RGB(250, 250, 250)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:9772 [css-function] rgba(0, 0, 0, 0.9) RGB(0, 0, 0) A=0.90
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:9816 [hex] #ffffff RGB(255, 255, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:9858 [hex] #9d87d2 RGB(157, 135, 210)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:9906 [hex] #ededed RGB(237, 237, 237)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:9950 [hex] #282828 RGB(40, 40, 40)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:9986 [hex] #cedae0 RGB(206, 218, 224)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:10031 [hex] #ffffff RGB(255, 255, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:10075 [css-keyword] "yellow
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:10106 [hex] #282c34 RGB(40, 44, 52)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:10143 [css-function] rgba(255, 255, 255, 0.1) RGB(255, 255, 255) A=0.10
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:10200 [hex] #3d424a RGB(61, 66, 74)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:10239 [hex] #5c0000 RGB(92, 0, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:10279 [hex] #178fb9 RGB(23, 143, 185)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:10317 [hex] #282c34 RGB(40, 44, 52)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:10361 [hex] #3d424a RGB(61, 66, 74)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:10388 [hex] #afb3b9 RGB(175, 179, 185)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:10422 [hex] #61dafb RGB(97, 218, 251)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:10458 [hex] #4f5766 RGB(79, 87, 102)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:10491 [hex] #a2e9fc RGB(162, 233, 252)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:10524 [hex] #ededed RGB(237, 237, 237)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:10551 [hex] #3d424a RGB(61, 66, 74)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:10598 [hex] #777d88 RGB(119, 125, 136)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:10650 [hex] #000000 RGB(0, 0, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:10700 [hex] #666c77 RGB(102, 108, 119)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:10755 [hex] #ffffff RGB(255, 255, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:10793 [hex] #37afa9 RGB(55, 175, 169)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:10831 [hex] #63b19e RGB(99, 177, 158)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:10869 [hex] #80b393 RGB(128, 179, 147)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:10907 [hex] #97b488 RGB(151, 180, 136)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:10945 [hex] #abb67d RGB(171, 182, 125)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:10983 [hex] #beb771 RGB(190, 183, 113)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:11021 [hex] #cfb965 RGB(207, 185, 101)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:11059 [hex] #dfba57 RGB(223, 186, 87)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:11097 [hex] #efbb49 RGB(239, 187, 73)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:11135 [hex] #febc38 RGB(254, 188, 56)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:11176 [hex] #000000 RGB(0, 0, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:11211 [hex] #61dafb RGB(97, 218, 251)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:11255 [hex] #282828 RGB(40, 40, 40)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:11302 [hex] #5e6167 RGB(94, 97, 103)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:11358 [hex] #46494e RGB(70, 73, 78)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:11400 [hex] #8f949d RGB(143, 148, 157)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:11451 [css-function] rgba(255, 255, 255, 0.85) RGB(255, 255, 255) A=0.85
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:11514 [hex] #000000 RGB(0, 0, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:11559 [hex] #290000 RGB(41, 0, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:11600 [hex] #5c0000 RGB(92, 0, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:11639 [hex] #eb3941 RGB(235, 57, 65)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:11678 [hex] #fc7f7f RGB(252, 127, 127)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:11725 [hex] #000000 RGB(0, 0, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:11772 [hex] #332b00 RGB(51, 43, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:11815 [hex] #665500 RGB(102, 85, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:11856 [hex] #f4bd00 RGB(244, 189, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:11897 [hex] #f5f2ed RGB(245, 242, 237)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:11936 [css-function] rgba(255,255,255,.95) RGB(255, 255, 255) A=0.95
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:11995 [css-function] rgba(0, 136, 250, 0.1) RGB(0, 136, 250) A=0.10
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:12058 [hex] #0088fa RGB(0, 136, 250)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:12093 [hex] #eeeeee RGB(238, 238, 238)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:12126 [hex] #000000 RGB(0, 0, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:12168 [hex] #ffffff RGB(255, 255, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:12192 [hex] #8f949d RGB(143, 148, 157)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:12219 [hex] #777d88 RGB(119, 125, 136)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:12247 [hex] #4f5766 RGB(79, 87, 102)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:12284 [hex] #200 RGB(34, 0, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:12314 [hex] #900 RGB(153, 0, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:12342 [hex] #f55 RGB(255, 85, 85)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:12382 [hex] #8f949d RGB(143, 148, 157)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:12426 [hex] #2683e2 RGB(38, 131, 226)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:12479 [hex] #1a6bbc RGB(26, 107, 188)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:12511 [hex] #fff RGB(255, 255, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:12533 [hex] #61dafb RGB(97, 218, 251)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:12570 [css-function] rgba(0, 0, 0, 0.75) RGB(0, 0, 0) A=0.75
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:12632 [css-function] rgba(0, 0, 0, 0.25) RGB(0, 0, 0) A=0.25
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:12688 [hex] #ffffff RGB(255, 255, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:12729 [css-keyword] "yellow
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:12781 [css-function] rgba(0, 0, 0, 0.25) RGB(0, 0, 0) A=0.25
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:12839 [css-function] rgba(255, 255, 255, 0.7) RGB(255, 255, 255) A=0.70
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:12890 [hex] #fc3a4b RGB(252, 58, 75)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:12923 [hex] #a2e9fc RGB(162, 233, 252)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:12959 [hex] #61dafb RGB(97, 218, 251)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:12990 [hex] #282c34 RGB(40, 44, 52)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:13028 [hex] #31363f RGB(49, 54, 63)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:13066 [hex] #3d424a RGB(61, 66, 74)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:13101 [hex] #cfd1d5 RGB(207, 209, 213)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:13146 [hex] #303542 RGB(48, 53, 66)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:13197 [hex] #363b4a RGB(54, 59, 74)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:13247 [hex] #7f8899 RGB(127, 136, 153)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:13289 [hex] #b2b2b2 RGB(178, 178, 178)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:13337 [hex] #949494 RGB(148, 148, 148)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:13382 [hex] #fcf3dc RGB(252, 243, 220)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:13433 [hex] #e3dbc5 RGB(227, 219, 197)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:13480 [hex] #efc457 RGB(239, 196, 87)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:13533 [hex] #d6af4d RGB(214, 175, 77)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:13582 [hex] #1d2129 RGB(29, 33, 41)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:13627 [hex] #282c34 RGB(40, 44, 52)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:13668 [hex] #c9cacd RGB(201, 202, 205)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:13715 [hex] #93959a RGB(147, 149, 154)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:13755 [hex] #3d485b RGB(61, 72, 91)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:13801 [hex] #465269 RGB(70, 82, 105)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:13843 [hex] #2683E2 RGB(38, 131, 226)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:13891 [hex] #1a76d4 RGB(26, 118, 212)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:13938 [hex] #11365e RGB(17, 54, 94)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:13980 [hex] #731fad RGB(115, 31, 173)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:14028 [hex] #611b94 RGB(97, 27, 148)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:14075 [hex] #e5c1ff RGB(229, 193, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:14125 [hex] #611b94 RGB(97, 27, 148)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:14181 [hex] #51167a RGB(81, 22, 122)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:14236 [hex] #e5c1ff RGB(229, 193, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:14287 [hex] #611b94 RGB(97, 27, 148)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:14344 [hex] #51167a RGB(81, 22, 122)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:14400 [hex] #e5c1ff RGB(229, 193, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:14444 [hex] #2683E2 RGB(38, 131, 226)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:14494 [hex] #1a76d4 RGB(26, 118, 212)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:14547 [hex] #f1cc14 RGB(241, 204, 20)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:14606 [hex] #e4c00f RGB(228, 192, 15)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:14659 [hex] #a6e59f RGB(166, 229, 159)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:14718 [hex] #89d281 RGB(137, 210, 129)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:14773 [hex] #c9cacd RGB(201, 202, 205)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:14834 [hex] #93959a RGB(147, 149, 154)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:14876 [hex] #fb3655 RGB(251, 54, 85)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:14924 [hex] #f82042 RGB(248, 32, 66)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:14964 [hex] #282c34 RGB(40, 44, 52)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:15008 [hex] #555b66 RGB(85, 91, 102)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:15055 [hex] #3d424a RGB(61, 66, 74)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:15087 [css-keyword] "yellow
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:15128 [hex] #f7923b RGB(247, 146, 59)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:15179 [css-function] rgba(23, 143, 185, 0.15) RGB(23, 143, 185) A=0.15
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:15249 [css-function] rgba(255, 255, 255, 0.05) RGB(255, 255, 255) A=0.05
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:15300 [hex] #4f5766 RGB(79, 87, 102)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:15327 [css-function] rgba(0, 0, 0, 0.5) RGB(0, 0, 0) A=0.50
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:15378 [hex] #178fb9 RGB(23, 143, 185)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:15403 [hex] #ffffff RGB(255, 255, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:15436 [hex] #ff8080 RGB(255, 128, 128)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:15470 [hex] #ffffff RGB(255, 255, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:15516 [hex] #fc3a4b RGB(252, 58, 75)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:15557 [hex] #178fb9 RGB(23, 143, 185)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:15599 [hex] #777d88 RGB(119, 125, 136)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:15631 [hex] #ffffff RGB(255, 255, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:15670 [hex] #ee1638 RGB(238, 22, 56)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:15715 [hex] #da1030 RGB(218, 16, 48)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:15754 [hex] #ffffff RGB(255, 255, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:15802 [hex] #ee1638 RGB(238, 22, 56)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:15835 [hex] #afb3b9 RGB(175, 179, 185)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:15868 [hex] #313640 RGB(49, 54, 64)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:15907 [css-function] rgba(255, 255, 255, 0.95) RGB(255, 255, 255) A=0.95
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:389:15958 [hex] #000000 RGB(0, 0, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:400:10611 [css-keyword] : red
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:400:10644 [css-keyword] : blue
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:400:10659 [css-keyword] : purple
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:400:10676 [css-keyword] : black
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:412:6476 [css-keyword] : purple
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:415:5407 [css-keyword] : green
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:415:19549 [css-keyword] : teal
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:480 [structure] [0,0,0,255] RGB(0, 0, 0) A=255.00
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:557 [structure] [0,0,0,255] RGB(0, 0, 0) A=255.00
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:682 [structure] [0,0,0,255] RGB(0, 0, 0) A=255.00
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:793 [structure] [0,0,0,255] RGB(0, 0, 0) A=255.00
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:995 [structure] [0,0,0] RGB(0, 0, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:2983 [structure] [255,255,255,255] RGB(255, 255, 255) A=255.00
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:3791 [structure] [240,248,255] RGB(240, 248, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:3818 [structure] [250,235,215] RGB(250, 235, 215)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:3837 [structure] [0,255,255] RGB(0, 255, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:3860 [structure] [127,255,212] RGB(127, 255, 212)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:3880 [structure] [240,255,255] RGB(240, 255, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:3900 [structure] [245,245,220] RGB(245, 245, 220)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:3921 [structure] [255,228,196] RGB(255, 228, 196)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:3941 [structure] [0,0,0] RGB(0, 0, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:3964 [structure] [255,235,205] RGB(255, 235, 205)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:3983 [structure] [0,0,255] RGB(0, 0, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:4004 [structure] [138,43,226] RGB(138, 43, 226)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:4023 [structure] [165,42,42] RGB(165, 42, 42)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:4045 [structure] [222,184,135] RGB(222, 184, 135)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:4069 [structure] [95,158,160] RGB(95, 158, 160)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:4093 [structure] [127,255,0] RGB(127, 255, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:4115 [structure] [210,105,30] RGB(210, 105, 30)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:4134 [structure] [255,127,80] RGB(255, 127, 80)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:4162 [structure] [100,149,237] RGB(100, 149, 237)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:4185 [structure] [255,248,220] RGB(255, 248, 220)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:4207 [structure] [220,20,60] RGB(220, 20, 60)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:4224 [structure] [0,255,255] RGB(0, 255, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:4245 [structure] [0,0,139] RGB(0, 0, 139)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:4264 [structure] [0,139,139] RGB(0, 139, 139)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:4290 [structure] [184,134,11] RGB(184, 134, 11)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:4312 [structure] [169,169,169] RGB(169, 169, 169)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:4336 [structure] [0,100,0] RGB(0, 100, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:4355 [structure] [169,169,169] RGB(169, 169, 169)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:4379 [structure] [189,183,107] RGB(189, 183, 107)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:4405 [structure] [139,0,139] RGB(139, 0, 139)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:4432 [structure] [85,107,47] RGB(85, 107, 47)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:4455 [structure] [255,140,0] RGB(255, 140, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:4478 [structure] [153,50,204] RGB(153, 50, 204)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:4499 [structure] [139,0,0] RGB(139, 0, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:4520 [structure] [233,150,122] RGB(233, 150, 122)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:4547 [structure] [143,188,143] RGB(143, 188, 143)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:4575 [structure] [72,61,139] RGB(72, 61, 139)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:4601 [structure] [47,79,79] RGB(47, 79, 79)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:4626 [structure] [47,79,79] RGB(47, 79, 79)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:4651 [structure] [0,206,209] RGB(0, 206, 209)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:4674 [structure] [148,0,211] RGB(148, 0, 211)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:4695 [structure] [255,20,147] RGB(255, 20, 147)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:4720 [structure] [0,191,255] RGB(0, 191, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:4740 [structure] [105,105,105] RGB(105, 105, 105)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:4762 [structure] [105,105,105] RGB(105, 105, 105)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:4787 [structure] [30,144,255] RGB(30, 144, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:4810 [structure] [178,34,34] RGB(178, 34, 34)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:4834 [structure] [255,250,240] RGB(255, 250, 240)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:4860 [structure] [34,139,34] RGB(34, 139, 34)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:4880 [structure] [255,0,255] RGB(255, 0, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:4902 [structure] [220,220,220] RGB(220, 220, 220)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:4927 [structure] [248,248,255] RGB(248, 248, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:4946 [structure] [255,215,0] RGB(255, 215, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:4968 [structure] [218,165,32] RGB(218, 165, 32)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:4986 [structure] [128,128,128] RGB(128, 128, 128)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:5006 [structure] [0,128,0] RGB(0, 128, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:5028 [structure] [173,255,47] RGB(173, 255, 47)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:5046 [structure] [128,128,128] RGB(128, 128, 128)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:5069 [structure] [240,255,240] RGB(240, 255, 240)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:5091 [structure] [255,105,180] RGB(255, 105, 180)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:5115 [structure] [205,92,92] RGB(205, 92, 92)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:5134 [structure] [75,0,130] RGB(75, 0, 130)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:5151 [structure] [255,255,240] RGB(255, 255, 240)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:5171 [structure] [240,230,140] RGB(240, 230, 140)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:5194 [structure] [230,230,250] RGB(230, 230, 250)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:5222 [structure] [255,240,245] RGB(255, 240, 245)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:5246 [structure] [124,252,0] RGB(124, 252, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:5271 [structure] [255,250,205] RGB(255, 250, 205)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:5295 [structure] [173,216,230] RGB(173, 216, 230)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:5320 [structure] [240,128,128] RGB(240, 128, 128)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:5344 [structure] [224,255,255] RGB(224, 255, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:5379 [structure] [250,250,210] RGB(250, 250, 210)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:5403 [structure] [211,211,211] RGB(211, 211, 211)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:5428 [structure] [144,238,144] RGB(144, 238, 144)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:5452 [structure] [211,211,211] RGB(211, 211, 211)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:5476 [structure] [255,182,193] RGB(255, 182, 193)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:5502 [structure] [255,160,122] RGB(255, 160, 122)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:5530 [structure] [32,178,170] RGB(32, 178, 170)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:5556 [structure] [135,206,250] RGB(135, 206, 250)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:5585 [structure] [119,136,153] RGB(119, 136, 153)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:5614 [structure] [119,136,153] RGB(119, 136, 153)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:5643 [structure] [176,196,222] RGB(176, 196, 222)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:5669 [structure] [255,255,224] RGB(255, 255, 224)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:5688 [structure] [0,255,0] RGB(0, 255, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:5708 [structure] [50,205,50] RGB(50, 205, 50)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:5726 [structure] [250,240,230] RGB(250, 240, 230)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:5748 [structure] [255,0,255] RGB(255, 0, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:5767 [structure] [128,0,0] RGB(128, 0, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:5794 [structure] [102,205,170] RGB(102, 205, 170)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:5819 [structure] [0,0,205] RGB(0, 0, 205)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:5842 [structure] [186,85,211] RGB(186, 85, 211)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:5868 [structure] [147,112,219] RGB(147, 112, 219)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:5897 [structure] [60,179,113] RGB(60, 179, 113)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:5926 [structure] [123,104,238] RGB(123, 104, 238)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:5958 [structure] [0,250,154] RGB(0, 250, 154)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:5986 [structure] [72,209,204] RGB(72, 209, 204)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:6015 [structure] [199,21,133] RGB(199, 21, 133)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:6041 [structure] [25,25,112] RGB(25, 25, 112)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:6063 [structure] [245,255,250] RGB(245, 255, 250)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:6087 [structure] [255,228,225] RGB(255, 228, 225)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:6110 [structure] [255,228,181] RGB(255, 228, 181)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:6136 [structure] [255,222,173] RGB(255, 222, 173)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:6155 [structure] [0,0,128] RGB(0, 0, 128)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:6173 [structure] [253,245,230] RGB(253, 245, 230)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:6193 [structure] [128,128,0] RGB(128, 128, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:6215 [structure] [107,142,35] RGB(107, 142, 35)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:6235 [structure] [255,165,0] RGB(255, 165, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:6257 [structure] [255,69,0] RGB(255, 69, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:6275 [structure] [218,112,214] RGB(218, 112, 214)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:6303 [structure] [238,232,170] RGB(238, 232, 170)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:6327 [structure] [152,251,152] RGB(152, 251, 152)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:6355 [structure] [175,238,238] RGB(175, 238, 238)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:6383 [structure] [219,112,147] RGB(219, 112, 147)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:6408 [structure] [255,239,213] RGB(255, 239, 213)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:6432 [structure] [255,218,185] RGB(255, 218, 185)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:6451 [structure] [205,133,63] RGB(205, 133, 63)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:6469 [structure] [255,192,203] RGB(255, 192, 203)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:6488 [structure] [221,160,221] RGB(221, 160, 221)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:6513 [structure] [176,224,230] RGB(176, 224, 230)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:6534 [structure] [128,0,128] RGB(128, 0, 128)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:6560 [structure] [102,51,153] RGB(102, 51, 153)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:6577 [structure] [255,0,0] RGB(255, 0, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:6597 [structure] [188,143,143] RGB(188, 143, 143)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:6621 [structure] [65,105,225] RGB(65, 105, 225)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:6646 [structure] [139,69,19] RGB(139, 69, 19)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:6665 [structure] [250,128,114] RGB(250, 128, 114)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:6690 [structure] [244,164,96] RGB(244, 164, 96)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:6712 [structure] [46,139,87] RGB(46, 139, 87)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:6733 [structure] [255,245,238] RGB(255, 245, 238)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:6754 [structure] [160,82,45] RGB(160, 82, 45)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:6773 [structure] [192,192,192] RGB(192, 192, 192)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:6795 [structure] [135,206,235] RGB(135, 206, 235)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:6819 [structure] [106,90,205] RGB(106, 90, 205)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:6842 [structure] [112,128,144] RGB(112, 128, 144)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:6866 [structure] [112,128,144] RGB(112, 128, 144)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:6885 [structure] [255,250,250] RGB(255, 250, 250)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:6911 [structure] [0,255,127] RGB(0, 255, 127)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:6933 [structure] [70,130,180] RGB(70, 130, 180)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:6950 [structure] [210,180,140] RGB(210, 180, 140)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:6969 [structure] [0,128,128] RGB(0, 128, 128)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:6989 [structure] [216,191,216] RGB(216, 191, 216)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:7010 [structure] [255,99,71] RGB(255, 99, 71)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:7032 [structure] [64,224,208] RGB(64, 224, 208)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:7052 [structure] [238,130,238] RGB(238, 130, 238)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:7072 [structure] [245,222,179] RGB(245, 222, 179)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:7092 [structure] [255,255,255] RGB(255, 255, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:7117 [structure] [245,245,245] RGB(245, 245, 245)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:7138 [structure] [255,255,0] RGB(255, 255, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:7162 [structure] [154,205,50] RGB(154, 205, 50)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:8009 [css-function] hsl(A)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:8049 [css-function] hwb(A)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:8520 [structure] [0,0,0,1] RGB(0, 0, 0) A=1.00
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:9080 [css-keyword] "transparent
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:9100 [structure] [0,0,0,0] RGB(0, 0, 0) A=0.00
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:10708 [css-function] hsl("+A[0]+", "+A[1]+"%, "+A[2]+"%)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:10746 [css-function] hsla("+A[0]+", "+A[1]+"%, "+A[2]+"%, "+A[3]+")
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:10886 [css-function] hwb("+A[0]+", "+A[1]+"%, "+A[2]+"%"+B+")
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:11721 [css-keyword] "gray
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:12916 [css-function] hsl(A)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:14268 [structure] [0,0,0] RGB(0, 0, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:18037 [structure] [0,0,0] RGB(0, 0, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:18794 [structure] [0,0,0] RGB(0, 0, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:21794 [css-keyword] "gray
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:22080 [structure] [0,0,0] RGB(0, 0, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:56439 [structure] {red:0,green:1,blue:2,alpha:3} RGB(0, 1, 2) A=3.00
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:56637 [css-keyword] : red
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:68215 [structure] [1,2,4,8] RGB(1, 2, 4) A=8.00
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:418:71328 [structure] [8,10,12] RGB(8, 10, 12)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:450:17517 [css-keyword] "Field
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:450:29904 [css-keyword] "Field
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:481:13391 [css-keyword] "Field
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:481:21593 [css-keyword] "field
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:481:36373 [css-keyword] "field
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:483:18757 [css-keyword] "Field
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:483:57554 [hex] #Acce RGB(170, 204, 204) A=0.93
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:494:3960 [terminal] \x1B[31m
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:494:3980 [terminal] \x1B[32m
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:494:4001 [terminal] \x1B[33m
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:494:4020 [terminal] \x1B[34m
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:494:4042 [terminal] \x1B[35m
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:494:4061 [terminal] \x1B[36m
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:494:4081 [terminal] \x1B[37m
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:494:4100 [terminal] \x1B[90m
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:506:6327 [css-keyword] ' field
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:506:6418 [css-keyword] ' field
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:506:6687 [css-keyword] ' field
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:506:6871 [css-keyword] ' field
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:506:7018 [css-keyword] ' field
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:506:7163 [css-keyword] ' field
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:506:7264 [css-keyword] ' field
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:506:12325 [css-keyword] ` field
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:520:137788 [css-keyword] "white
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:521:91599 [css-keyword] "azure
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:521:106384 [css-keyword] "azure
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:541:2128 [css-keyword] "Field
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:541:6358 [css-keyword] "field
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:541:6597 [css-keyword] "field
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:548:21793 [css-keyword] "field
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:548:28521 [css-keyword] "Field
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:554:30792 [css-keyword] "field
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:565:16853 [structure] [0,0,0,0] RGB(0, 0, 0) A=0.00
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:565:17063 [structure] [0,0,0,0] RGB(0, 0, 0) A=0.00
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:565:17477 [structure] [0,0,0,0] RGB(0, 0, 0) A=0.00
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:565:19759 [structure] [0,0,0,0] RGB(0, 0, 0) A=0.00
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:565:20085 [structure] [0,0,0,0] RGB(0, 0, 0) A=0.00
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:565:20448 [structure] [0,0,0,0] RGB(0, 0, 0) A=0.00
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:565:20826 [structure] [0,0,0,0] RGB(0, 0, 0) A=0.00
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:575:8001 [structure] [0,32,2] RGB(0, 32, 2)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:575:20076 [structure] [1,2,3,5] RGB(1, 2, 3) A=5.00
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:583:17261 [hex] #cda RGB(204, 221, 170)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:587:14517 [hex] #cda RGB(204, 221, 170)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:587:16118 [hex] #DEFA RGB(221, 238, 255) A=0.67
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:587:16217 [hex] #DEFA RGB(221, 238, 255) A=0.67
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:587:16273 [hex] #DEFA RGB(221, 238, 255) A=0.67
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:587:16343 [hex] #DEFA RGB(221, 238, 255) A=0.67
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:587:40383 [hex] #cda RGB(204, 221, 170)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:588:5226 [hex] #DEFA RGB(221, 238, 255) A=0.67
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:591:91146 [css-keyword] "canvas
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:591:93349 [css-keyword] "mark
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:597:96 [css-keyword] "CANVAS
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:683:5104 [structure] [0,0,0] RGB(0, 0, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:758:21222 [css-keyword] "aqua
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:780:2581 [structure] [0,0,0] RGB(0, 0, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:3467 [css-function] rgb(135,0,255) RGB(135, 0, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:3495 [css-function] rgb(255,0,135) RGB(255, 0, 135)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:3519 [css-function] rgb(215,119,87) RGB(215, 119, 87)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:3551 [css-function] rgb(245,149,117) RGB(245, 149, 117)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:3581 [css-function] rgb(87,105,247) RGB(87, 105, 247)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:3608 [css-function] rgb(0,102,102) RGB(0, 102, 102)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:3629 [css-function] rgb(71,130,200) RGB(71, 130, 200)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:3663 [css-function] rgb(153,153,153) RGB(153, 153, 153)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:3687 [css-function] rgb(0,0,0) RGB(0, 0, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:3712 [css-function] rgb(255,255,255) RGB(255, 255, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:3745 [css-function] rgb(102,102,102) RGB(102, 102, 102)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:3775 [css-function] rgb(87,105,247) RGB(87, 105, 247)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:3802 [css-function] rgb(0,0,255) RGB(0, 0, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:3825 [css-function] rgb(44,122,57) RGB(44, 122, 57)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:3848 [css-function] rgb(171,43,63) RGB(171, 43, 63)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:3873 [css-function] rgb(150,108,30) RGB(150, 108, 30)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:3901 [css-function] rgb(105,219,124) RGB(105, 219, 124)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:3932 [css-function] rgb(255,168,180) RGB(255, 168, 180)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:3967 [css-function] rgb(199,225,203) RGB(199, 225, 203)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:4004 [css-function] rgb(253,210,216) RGB(253, 210, 216)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:4037 [css-function] rgb(47,157,68) RGB(47, 157, 68)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:4070 [css-function] rgb(209,69,75) RGB(209, 69, 75)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:4107 [css-function] rgb(144,194,156) RGB(144, 194, 156)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:4148 [css-function] rgb(232,165,173) RGB(232, 165, 173)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:4190 [css-function] rgb(220,38,38) RGB(220, 38, 38)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:4231 [css-function] rgb(37,99,235) RGB(37, 99, 235)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:4273 [css-function] rgb(22,163,74) RGB(22, 163, 74)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:4316 [css-function] rgb(202,138,4) RGB(202, 138, 4)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:4359 [css-function] rgb(147,51,234) RGB(147, 51, 234)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:4403 [css-function] rgb(234,88,12) RGB(234, 88, 12)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:4444 [css-function] rgb(219,39,119) RGB(219, 39, 119)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:4486 [css-function] rgb(8,145,178) RGB(8, 145, 178)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:4520 [hex] #cd00cd RGB(205, 0, 205)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:4541 [hex] #cd00cd RGB(205, 0, 205)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:4558 [hex] #cdcd00 RGB(205, 205, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:4582 [hex] #ffff00 RGB(255, 255, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:4603 [hex] #0000ee RGB(0, 0, 238)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:4622 [hex] #00cdcd RGB(0, 205, 205)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:4636 [hex] #4782C8 RGB(71, 130, 200)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:4662 [hex] #e5e5e5 RGB(229, 229, 229)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:4677 [hex] #000000 RGB(0, 0, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:4699 [hex] #ffffff RGB(255, 255, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:4723 [hex] #7f7f7f RGB(127, 127, 127)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:4744 [hex] #0000ee RGB(0, 0, 238)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:4763 [hex] #0000ee RGB(0, 0, 238)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:4781 [hex] #00cd00 RGB(0, 205, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:4797 [hex] #cd0000 RGB(205, 0, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:4815 [hex] #cdcd00 RGB(205, 205, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:4835 [hex] #00cd00 RGB(0, 205, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:4857 [hex] #cd0000 RGB(205, 0, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:4883 [hex] #00cd00 RGB(0, 205, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:4911 [hex] #cd0000 RGB(205, 0, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:4935 [hex] #00ff00 RGB(0, 255, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:4961 [hex] #ff0000 RGB(255, 0, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:4991 [hex] #00cd00 RGB(0, 205, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:5023 [hex] #cd0000 RGB(205, 0, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:5056 [hex] #cd0000 RGB(205, 0, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:5090 [hex] #0000cd RGB(0, 0, 205)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:5125 [hex] #00cd00 RGB(0, 205, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:5161 [hex] #cdcd00 RGB(205, 205, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:5197 [hex] #cd00cd RGB(205, 0, 205)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:5233 [hex] #cd8500 RGB(205, 133, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:5267 [hex] #ff1493 RGB(255, 20, 147)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:5301 [hex] #00cdcd RGB(0, 205, 205)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:5328 [hex] #ff00ff RGB(255, 0, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:5349 [hex] #ff00ff RGB(255, 0, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:5366 [hex] #cdcd00 RGB(205, 205, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:5390 [hex] #ffff00 RGB(255, 255, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:5411 [hex] #5c5cff RGB(92, 92, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:5430 [hex] #00ffff RGB(0, 255, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:5444 [hex] #4782c8 RGB(71, 130, 200)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:5470 [hex] #e5e5e5 RGB(229, 229, 229)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:5485 [hex] #ffffff RGB(255, 255, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:5507 [hex] #000000 RGB(0, 0, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:5531 [hex] #e5e5e5 RGB(229, 229, 229)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:5552 [hex] #5c5cff RGB(92, 92, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:5571 [hex] #5c5cff RGB(92, 92, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:5589 [hex] #00ff00 RGB(0, 255, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:5605 [hex] #ff0000 RGB(255, 0, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:5623 [hex] #ffff00 RGB(255, 255, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:5643 [hex] #00cd00 RGB(0, 205, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:5665 [hex] #cd0000 RGB(205, 0, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:5691 [hex] #00cd00 RGB(0, 205, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:5719 [hex] #cd0000 RGB(205, 0, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:5743 [hex] #00ff00 RGB(0, 255, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:5769 [hex] #ff0000 RGB(255, 0, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:5799 [hex] #00cd00 RGB(0, 205, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:5831 [hex] #cd0000 RGB(205, 0, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:5864 [hex] #ff0000 RGB(255, 0, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:5898 [hex] #0000ff RGB(0, 0, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:5933 [hex] #00ff00 RGB(0, 255, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:5969 [hex] #ffff00 RGB(255, 255, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:6005 [hex] #ff00ff RGB(255, 0, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:6041 [hex] #ff8700 RGB(255, 135, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:6075 [hex] #ff69b4 RGB(255, 105, 180)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:6109 [hex] #00ffff RGB(0, 255, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:6136 [css-function] rgb(135,0,255) RGB(135, 0, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:6164 [css-function] rgb(0,102,204) RGB(0, 102, 204)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:6188 [css-function] rgb(255,153,51) RGB(255, 153, 51)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:6220 [css-function] rgb(255,183,101) RGB(255, 183, 101)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:6250 [css-function] rgb(51,102,255) RGB(51, 102, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:6277 [css-function] rgb(51,102,102) RGB(51, 102, 102)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:6299 [css-function] rgb(71,130,200) RGB(71, 130, 200)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:6333 [css-function] rgb(153,153,153) RGB(153, 153, 153)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:6357 [css-function] rgb(0,0,0) RGB(0, 0, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:6382 [css-function] rgb(255,255,255) RGB(255, 255, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:6415 [css-function] rgb(102,102,102) RGB(102, 102, 102)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:6445 [css-function] rgb(51,102,255) RGB(51, 102, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:6472 [css-function] rgb(51,102,255) RGB(51, 102, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:6498 [css-function] rgb(0,102,153) RGB(0, 102, 153)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:6521 [css-function] rgb(204,0,0) RGB(204, 0, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:6544 [css-function] rgb(255,153,0) RGB(255, 153, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:6571 [css-function] rgb(153,204,255) RGB(153, 204, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:6602 [css-function] rgb(255,204,204) RGB(255, 204, 204)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:6637 [css-function] rgb(209,231,253) RGB(209, 231, 253)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:6674 [css-function] rgb(255,233,233) RGB(255, 233, 233)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:6707 [css-function] rgb(51,102,204) RGB(51, 102, 204)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:6741 [css-function] rgb(153,51,51) RGB(153, 51, 51)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:6778 [css-function] rgb(102,153,204) RGB(102, 153, 204)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:6819 [css-function] rgb(204,153,153) RGB(204, 153, 153)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:6861 [css-function] rgb(204,0,0) RGB(204, 0, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:6900 [css-function] rgb(0,102,204) RGB(0, 102, 204)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:6942 [css-function] rgb(0,204,0) RGB(0, 204, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:6983 [css-function] rgb(255,204,0) RGB(255, 204, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:7026 [css-function] rgb(128,0,128) RGB(128, 0, 128)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:7069 [css-function] rgb(255,128,0) RGB(255, 128, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:7110 [css-function] rgb(255,102,178) RGB(255, 102, 178)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:7153 [css-function] rgb(0,178,178) RGB(0, 178, 178)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:7187 [css-function] rgb(175,135,255) RGB(175, 135, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:7217 [css-function] rgb(253,93,177) RGB(253, 93, 177)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:7242 [css-function] rgb(215,119,87) RGB(215, 119, 87)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:7274 [css-function] rgb(235,159,127) RGB(235, 159, 127)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:7304 [css-function] rgb(177,185,249) RGB(177, 185, 249)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:7332 [css-function] rgb(72,150,140) RGB(72, 150, 140)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:7354 [css-function] rgb(71,130,200) RGB(71, 130, 200)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:7388 [css-function] rgb(136,136,136) RGB(136, 136, 136)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:7412 [css-function] rgb(255,255,255) RGB(255, 255, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:7443 [css-function] rgb(0,0,0) RGB(0, 0, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:7470 [css-function] rgb(153,153,153) RGB(153, 153, 153)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:7500 [css-function] rgb(177,185,249) RGB(177, 185, 249)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:7528 [css-function] rgb(177,185,249) RGB(177, 185, 249)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:7555 [css-function] rgb(78,186,101) RGB(78, 186, 101)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:7579 [css-function] rgb(255,107,128) RGB(255, 107, 128)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:7606 [css-function] rgb(255,193,7) RGB(255, 193, 7)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:7633 [css-function] rgb(34,92,43) RGB(34, 92, 43)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:7661 [css-function] rgb(122,41,54) RGB(122, 41, 54)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:7694 [css-function] rgb(71,88,74) RGB(71, 88, 74)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:7728 [css-function] rgb(105,72,77) RGB(105, 72, 77)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:7759 [css-function] rgb(56,166,96) RGB(56, 166, 96)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:7792 [css-function] rgb(179,89,107) RGB(179, 89, 107)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:7830 [css-function] rgb(46,107,58) RGB(46, 107, 58)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:7869 [css-function] rgb(139,57,69) RGB(139, 57, 69)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:7909 [css-function] rgb(220,38,38) RGB(220, 38, 38)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:7950 [css-function] rgb(37,99,235) RGB(37, 99, 235)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:7992 [css-function] rgb(22,163,74) RGB(22, 163, 74)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:8035 [css-function] rgb(202,138,4) RGB(202, 138, 4)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:8078 [css-function] rgb(147,51,234) RGB(147, 51, 234)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:8122 [css-function] rgb(234,88,12) RGB(234, 88, 12)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:8163 [css-function] rgb(219,39,119) RGB(219, 39, 119)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:8205 [css-function] rgb(8,145,178) RGB(8, 145, 178)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:8239 [css-function] rgb(175,135,255) RGB(175, 135, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:8269 [css-function] rgb(51,153,255) RGB(51, 153, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:8294 [css-function] rgb(255,153,51) RGB(255, 153, 51)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:8326 [css-function] rgb(255,183,101) RGB(255, 183, 101)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:8356 [css-function] rgb(153,204,255) RGB(153, 204, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:8384 [css-function] rgb(102,153,153) RGB(102, 153, 153)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:8407 [css-function] rgb(71,130,200) RGB(71, 130, 200)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:8441 [css-function] rgb(136,136,136) RGB(136, 136, 136)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:8465 [css-function] rgb(255,255,255) RGB(255, 255, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:8496 [css-function] rgb(0,0,0) RGB(0, 0, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:8523 [css-function] rgb(153,153,153) RGB(153, 153, 153)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:8553 [css-function] rgb(153,204,255) RGB(153, 204, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:8581 [css-function] rgb(153,204,255) RGB(153, 204, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:8608 [css-function] rgb(51,153,255) RGB(51, 153, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:8632 [css-function] rgb(255,102,102) RGB(255, 102, 102)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:8659 [css-function] rgb(255,204,0) RGB(255, 204, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:8686 [css-function] rgb(0,68,102) RGB(0, 68, 102)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:8714 [css-function] rgb(102,0,0) RGB(102, 0, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:8745 [css-function] rgb(62,81,91) RGB(62, 81, 91)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:8779 [css-function] rgb(62,44,44) RGB(62, 44, 44)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:8809 [css-function] rgb(0,119,179) RGB(0, 119, 179)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:8842 [css-function] rgb(179,0,0) RGB(179, 0, 0)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:8877 [css-function] rgb(26,99,128) RGB(26, 99, 128)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:8916 [css-function] rgb(128,21,21) RGB(128, 21, 21)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:8956 [css-function] rgb(255,102,102) RGB(255, 102, 102)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:8999 [css-function] rgb(102,178,255) RGB(102, 178, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:9043 [css-function] rgb(102,255,102) RGB(102, 255, 102)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:9088 [css-function] rgb(255,255,102) RGB(255, 255, 102)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:9133 [css-function] rgb(178,102,255) RGB(178, 102, 255)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:9178 [css-function] rgb(255,178,102) RGB(255, 178, 102)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:9221 [css-function] rgb(255,153,204) RGB(255, 153, 204)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:795:9264 [css-function] rgb(102,204,204) RGB(102, 204, 204)
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:1776:1061 [structure] [1,0.75,0.5,0.25] RGB(255, 191, 127) A=0.25
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:1844:27479 [css-keyword] "Aqua
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:1844:36208 [css-keyword] "Aqua
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:1848:40 [css-keyword] ' field
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:1855:84 [css-keyword] ' field
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:1876:15651 [css-keyword] "black
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:2233:605 [css-keyword] "red
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:2233:611 [css-keyword] "blue
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:2233:618 [css-keyword] "green
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:2233:626 [css-keyword] "yellow
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:2233:635 [css-keyword] "purple
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:2233:644 [css-keyword] "orange
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:2233:653 [css-keyword] "pink
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:2233:660 [css-keyword] "cyan
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:2287:114 [css-keyword] ' field
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:2318:61 [css-keyword] "blue
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:2396:61 [css-keyword] "orange
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:2396:6281 [css-keyword] " field
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:2396:6368 [css-keyword] " field
+/Users/stevemorin/.nvm/versions/node/v24.6.0/lib/node_modules/@anthropic-ai/claude-code/cli.js:3148:22 [css-keyword] ' field

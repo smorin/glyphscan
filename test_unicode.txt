@@ -1,0 +1,12 @@
+Test Unicode File
+=================
+
+ASCII text here
+Some emoji: 😀 🎨 🌈
+Math symbols: ∑ ∏ ∫ ∞
+Arrows: → ← ↑ ↓
+Greek: α β γ δ
+Chinese: 你好世界
+Japanese: こんにちは
+Special chars: © ® ™ €
+Zero-width: ​‌‍ (between these parentheses)
